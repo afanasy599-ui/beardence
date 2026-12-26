@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "beardance",
+  "version": "${version}",
+  "name": "BearDance",
+  "description": "Client-side bear dance. Only you can see it.",
+  "authors": ["redrss"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["redrss.beardance.BearDance"] },
+  "mixins": ["beardance.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
